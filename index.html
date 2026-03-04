@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Weather</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="container">
+            <p id="heading">"Check the Weather AnyWhere!"</p>
+            <div id="card">
+                <div id="location">
+                    <label for="place"><b>Location :</b></label>
+                    <input type="text" id="place" placeholder="Enter Location">
+                    <button id="search">Search</button>
+                    <p id="errMsg" style="color: red; display: none; font-size: 1rem; margin-left: 7rem;">Please Enter City Name</p>
+                </div>
+                <div id="info">
+                    <div id="head">
+                        <h4 id="city"><span id="cityName"></span></h4>
+                        <div id="image"><img id="wIcon"></div>
+                    </div>
+                    <p><span id="localTime"></span></p>
+                    <p><span id="temp"></span></p>
+                    <p><span id="humidity"></span></p>
+                    <p><span id="windVel"></span></p>
+                    <p><span id="condition"></span></p>
+                </div>
+                <div id="mod">
+                <button class="change" id="change_w" style="display: none;">Change WindVelocity</button>
+                <button class="change" id="change_t" style="display: none;">Change Temperature</button>
+                </div>
+                <div id="image">
+                    <img id="wIcon">
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

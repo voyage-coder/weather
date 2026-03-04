@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1a237e;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e3f2fd;
+}
+
+#container{
+    background-color: #3949ab;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 30vh;
+    width: 70vh;
+}
+
+input{
+    width: 55%;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3949ab;  /* Deep Purple Gray */
+    color: #e3f2fd;
+    outline: none;
+    border: 2px solid rgb(193, 193, 239);
+}
+input::placeholder{
+    color: #e3f2fd;
+}
+
+button{
+    padding: 7px 7px;
+    margin-left: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(193, 193, 239);  /* Neon Cyan */
+    color: #1a237e;             /* Midnight Navy text */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #4fc3f7;  /* Sky Blue */
+}
+
+#heading{
+    font-size: 2rem;
+    color: #f6f9f6;
+    font-weight: bold;
+    text-align: center;
+}
+#card{
+    margin: 2rem 0 2rem 0;
+}
+
+#card label,input,button,p{
+    font-size: 1.5rem;
+}
+#city{
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+span{
+    margin-left: 1rem;
+}
+.change{
+    margin-top: 1rem;
+}
+#mod{
+    display: flex;
+}
+#head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
